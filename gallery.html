@@ -1,0 +1,177 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Gallery - Cultural Festivals</title>
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/lightbox2/2.11.4/css/lightbox.min.css">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+</head>
+<body>
+  <header class="header">
+    <div class="container">
+      <a href="index.html" class="logo"><img src="images/stackly logo.webp" alt="Stackly Logo" class="logo-img"></a>
+      <nav class="nav">
+        <ul class="nav-list">
+          <li><a href="index.html">Home</a></li>
+          <li><a href="about.html">About</a></li>
+          <li><a href="events.html">Events</a></li>
+          <li><a href="gallery.html" class="active">Gallery</a></li>
+          <li><a href="contact.html">Contact</a></li>
+          <li class="nav-auth-mobile"><a href="login.html">Login</a></li>
+          <li class="nav-auth-mobile"><a href="signup.html">Sign Up</a></li>
+        </ul>
+      </nav>
+      <div class="header-actions">
+        <a href="login.html" class="auth-btn auth-btn-login">Login</a>
+        <a href="signup.html" class="auth-btn auth-btn-signup">Sign Up</a>
+      </div>
+      <div class="hamburger"><i class="fas fa-bars"></i></div>
+    </div>
+  </header>
+
+  <!-- Section 1: Page Hero -->
+  <section class="page-hero">
+    <div class="container">
+      <h1>Festival Gallery</h1>
+      <p>A visual journey through the world's most colorful celebrations.</p>
+    </div>
+  </section>
+
+  <!-- Section 2: Photo Grid -->
+  <section class="section photo-gallery">
+    <div class="container">
+      <div class="gallery-filter">
+        <button class="filter-btn active" data-filter="all">All</button>
+        <button class="filter-btn" data-filter="lights">Lights</button>
+        <button class="filter-btn" data-filter="culture">Culture</button>
+        <button class="filter-btn" data-filter="music-events">Music</button>
+        <button class="filter-btn" data-filter="food">Food</button>
+      </div>
+      <div class="gallery-masonry">
+        <a href="./images/pngtree-energetic-holi-festival-scene-a-vibrant-explosion-of-colors-and-joy-image_17066461.webp" data-lightbox="festivals" data-title="Diwali Lights" class="gallery-item-grid" data-category="lights">
+          <img src="./images/pngtree-energetic-holi-festival-scene-a-vibrant-explosion-of-colors-and-joy-image_17066461.webp" alt="Diwali">
+          <div class="gallery-overlay"><i class="fas fa-search-plus"></i></div>
+        </a>
+        <a href="./images/traditional-indian-festival-food-arrangement-bananas-rice-sweets-ripe-marigold-flowers-rustic-table-cultural-433645344.webp" data-lightbox="festivals" data-title="Rio Carnival" class="gallery-item-grid" data-category="music-events">
+          <img src="./images/traditional-indian-festival-food-arrangement-bananas-rice-sweets-ripe-marigold-flowers-rustic-table-cultural-433645344.webp" alt="Rio Carnival">
+          <div class="gallery-overlay"><i class="fas fa-search-plus"></i></div>
+        </a>
+        <a href="./images/festive.webp" data-lightbox="festivals" data-title="Oktoberfest" class="gallery-item-grid" data-category="food">
+          <img src="./images/festive.webp" alt="Oktoberfest">
+          <div class="gallery-overlay"><i class="fas fa-search-plus"></i></div>
+        </a>
+        <a href="images/photo-1488459716781.webp" data-lightbox="festivals" data-title="Holi Colors" class="gallery-item-grid" data-category="culture">
+          <img src="images/photo-1488459716781.webp" alt="Holi">
+          <div class="gallery-overlay"><i class="fas fa-search-plus"></i></div>
+        </a>
+        <a href="images/photo-1504674900247.webp" data-lightbox="festivals" data-title="Festival Feast" class="gallery-item-grid" data-category="food">
+          <img src="images/photo-1504674900247.webp" alt="Food">
+          <div class="gallery-overlay"><i class="fas fa-search-plus"></i></div>
+        </a>
+        <a href="images/photo-1540575467063.webp" data-lightbox="festivals" data-title="Concert Crowd" class="gallery-item-grid" data-category="music-events">
+          <img src="images/photo-1540575467063.webp" alt="Concert">
+          <div class="gallery-overlay"><i class="fas fa-search-plus"></i></div>
+        </a>
+        <a href="images/photo-1470229722913.webp" data-lightbox="festivals" data-title="Live Music" class="gallery-item-grid" data-category="music-events">
+          <img src="images/photo-1470229722913.webp" alt="Live Music">
+          <div class="gallery-overlay"><i class="fas fa-search-plus"></i></div>
+        </a>
+        <a href="images/photo-1493225457124.webp" data-lightbox="festivals" data-title="Festival Celebration" class="gallery-item-grid" data-category="culture">
+          <img src="images/photo-1493225457124.webp" alt="Celebration">
+          <div class="gallery-overlay"><i class="fas fa-search-plus"></i></div>
+        </a>
+        <a href="images/photo-1517457373958.webp" data-lightbox="festivals" data-title="Night Festival" class="gallery-item-grid" data-category="lights">
+          <img src="images/photo-1517457373958.webp" alt="Night">
+          <div class="gallery-overlay"><i class="fas fa-search-plus"></i></div>
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- Section 3: Video Section -->
+  <section class="section video-section">
+    <div class="container">
+      <div class="section-header">
+        <h2>Festival Highlights</h2>
+        <p>Watch the magic of cultural celebrations come to life.</p>
+      </div>
+      <div class="video-grid">
+        <div class="video-card">
+          <div class="video-thumb" style="background:url('images/photo-1533174072545.webp')center/cover">
+            <a href="404.html"><i class="fas fa-play-circle"></i></a>
+          </div>
+          <h3>Diwali: Festival of Lights</h3>
+        </div>
+        <div class="video-card">
+          <div class="video-thumb" style="background:url('images/photo-1514525253161.webp')center/cover">
+            <a href="404.html"><i class="fas fa-play-circle"></i></a>
+          </div>
+          <h3>Rio Carnival 2026 Highlights</h3>
+        </div>
+        <div class="video-card">
+          <div class="video-thumb" style="background:url('images/photo-1488459716781.webp')center/cover">
+            <a href="404.html"><i class="fas fa-play-circle"></i></a>
+          </div>
+          <h3>Holi: Colors of Joy</h3>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Section 4: Download -->
+  <section class="section download-section">
+    <div class="container">
+      <h2>Download Festival Memories</h2>
+      <p>Get our exclusive festival photo pack featuring high-resolution images from around the world.</p>
+      <a href="404.html" class="btn btn-primary"><i class="fas fa-download"></i> Download Free Pack</a>
+    </div>
+  </section>
+
+  <footer class="footer">
+    <div class="container footer-grid">
+      <div class="footer-about">
+        <h3><a href="index.html"><img src="images/stackly logo.webp" alt="Stackly Logo" class="footer-logo-img"></a></h3>
+        <p>Celebrating cultural diversity through festivals, traditions, and community events worldwide.</p>
+        <div class="social-links">
+          <a href="404.html"><i class="fab fa-facebook"></i></a>
+          <a href="404.html"><i class="fab fa-instagram"></i></a>
+          <a href="404.html"><i class="fab fa-twitter"></i></a>
+          <a href="404.html"><i class="fab fa-youtube"></i></a>
+        </div>
+      </div>
+      <div class="footer-links">
+        <h4>Quick Links</h4>
+        <ul>
+          <li><a href="about.html">About Us</a></li>
+          <li><a href="events.html">Events</a></li>
+          <li><a href="gallery.html">Gallery</a></li>
+          <li><a href="contact.html">Contact</a></li>
+        </ul>
+      </div>
+      <div class="footer-links">
+        <h4>Categories</h4>
+        <ul>
+          <li><a href="#">Music Festivals</a></li>
+          <li><a href="#">Food Festivals</a></li>
+          <li><a href="#">Religious Festivals</a></li>
+          <li><a href="#">Art Festivals</a></li>
+        </ul>
+      </div>
+      <div class="footer-contact">
+        <h4>Contact</h4>
+        <ul>
+          <li><i class="fas fa-map-marker-alt"></i> 123 Culture St, NY 10001</li>
+          <li><i class="fas fa-phone"></i> +1 (555) 123-4567</li>
+          <li><i class="fas fa-envelope"></i> info@culturefest.com</li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom"><p>&copy; 2026 CultureFest. All rights reserved.</p></div>
+  </footer>
+
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/lightbox2/2.11.4/js/lightbox-plus-jquery.min.js"></script>
+  <script src="js/main.js"></script>
+</body>
+</html>

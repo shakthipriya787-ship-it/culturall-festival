@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Admin Dashboard - CultureFest</title>
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+</head>
+<body class="dashboard-page">
+  <div class="dashboard-header-bar">
+    <button class="mobile-toggle" id="mobileToggle"><i class="fas fa-bars"></i></button>
+    <a href="index.html" class="logo"><img src="images/stackly logo.webp" alt="Stackly Logo" class="logo-img"></a>
+  </div>
+  <aside class="dashboard-sidebar" id="sidebar">
+    <div class="sidebar-header">
+      <a href="index.html" class="logo"><img src="images/stackly logo.webp" alt="Stackly Logo" class="logo-img"></a>
+      <button class="sidebar-close" id="sidebarClose"><i class="fas fa-times"></i></button>
+    </div>
+    <div class="sidebar-profile">
+      <div class="user-avatar" id="sidebarAvatar">A</div>
+      <div class="sidebar-welcome">Welcome, <span id="sidebarUserName">Admin</span></div>
+    </div>
+    <nav class="dashboard-nav">
+      <a href="admin-dashboard.html"><i class="fas fa-tachometer-alt"></i> Dashboard</a>
+      <a href="admin-dashboard.html#events"><i class="fas fa-calendar-alt"></i> Events</a>
+      <a href="admin-dashboard.html#users"><i class="fas fa-users"></i> Users</a>
+      <a href="#" class="logout-btn"><i class="fas fa-sign-out-alt"></i> Logout</a>
+    </nav>
+  </aside>
+
+  <main class="dashboard-main">
+    <div class="dashboard-header">
+      <h1>Admin Dashboard</h1>
+    </div>
+
+    <div class="stats-grid">
+      <div class="stat-card">
+        <div class="stat-icon orange"><i class="fas fa-users"></i></div>
+        <div class="stat-card-body">
+          <h3 id="totalUsers">0</h3>
+          <p>Total Users</p>
+        </div>
+      </div>
+      <div class="stat-card">
+        <div class="stat-icon blue"><i class="fas fa-shield-alt"></i></div>
+        <div class="stat-card-body">
+          <h3 id="totalAdmins">0</h3>
+          <p>Admins</p>
+        </div>
+      </div>
+      <div class="stat-card">
+        <div class="stat-icon green"><i class="fas fa-calendar-check"></i></div>
+        <div class="stat-card-body">
+          <h3 id="totalEvents">0</h3>
+          <p>Total Events</p>
+        </div>
+      </div>
+      <div class="stat-card">
+        <div class="stat-icon purple"><i class="fas fa-star"></i></div>
+        <div class="stat-card-body">
+          <h3>4.8</h3>
+          <p>Avg. Rating</p>
+        </div>
+      </div>
+    </div>
+
+    <div class="dashboard-card" id="events">
+      <h3><i class="fas fa-calendar-alt"></i> Festival Events</h3>
+      <div class="table-wrap">
+        <table class="dashboard-table">
+          <thead>
+            <tr>
+              <th>#</th>
+              <th>Event Name</th>
+              <th>Date</th>
+              <th>Location</th>
+              <th>Status</th>
+            </tr>
+          </thead>
+          <tbody id="eventsTableBody"></tbody>
+        </table>
+      </div>
+    </div>
+
+    <div class="dashboard-card" id="users">
+      <h3><i class="fas fa-users"></i> Registered Users</h3>
+      <div class="table-wrap">
+        <table class="dashboard-table">
+          <thead>
+            <tr>
+              <th>#</th>
+              <th>Name</th>
+              <th>Email</th>
+              <th>Role</th>
+              <th>Joined</th>
+            </tr>
+          </thead>
+          <tbody id="usersTableBody"></tbody>
+        </table>
+      </div>
+    </div>
+  </main>
+
+  <script src="js/main.js"></script>
+</body>
+</html>

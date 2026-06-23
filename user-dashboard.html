@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>MY Dashboard - CultureFest</title>
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+</head>
+<body class="dashboard-page">
+  <div class="dashboard-header-bar">
+    <button class="mobile-toggle" id="mobileToggle"><i class="fas fa-bars"></i></button>
+    <a href="index.html" class="logo"><img src="images/stackly logo.webp" alt="Stackly Logo" class="logo-img"></a>
+  </div>
+
+  <aside class="dashboard-sidebar" id="sidebar">
+    <div class="sidebar-header">
+      <a href="index.html" class="logo"><img src="images/stackly logo.webp" alt="Stackly Logo" class="logo-img"></a>
+      <button class="sidebar-close" id="sidebarClose"><i class="fas fa-times"></i></button>
+    </div>
+    <div class="sidebar-profile">
+      <div class="user-avatar" id="sidebarAvatar">U</div>
+      <div class="sidebar-welcome">Welcome, <span id="sidebarUserName">User</span></div>
+    </div>
+    <nav class="dashboard-nav">
+      <a href="user-dashboard.html"><i class="fas fa-tachometer-alt"></i> Dashboard</a>
+      <a href="user-dashboard.html#events"><i class="fas fa-calendar-alt"></i> My Events</a>
+      <a href="user-dashboard.html#profile"><i class="fas fa-user-cog"></i> Profile</a>
+      <a href="#" class="logout-btn"><i class="fas fa-sign-out-alt"></i> Logout</a>
+    </nav>
+  </aside>
+
+  <main class="dashboard-main">
+    <div class="dashboard-header">
+      <h1>User Dashboard</h1>
+      
+    </div>
+
+    <div class="stats-grid">
+      <div class="stat-card">
+        <div class="stat-icon green"><i class="fas fa-calendar-check"></i></div>
+        <div class="stat-card-body">
+          <h3>3</h3>
+          <p>Booked Events</p>
+        </div>
+      </div>
+      <div class="stat-card">
+        <div class="stat-icon orange"><i class="fas fa-heart"></i></div>
+        <div class="stat-card-body">
+          <h3>6</h3>
+          <p>Wishlist</p>
+        </div>
+      </div>
+      <div class="stat-card">
+        <div class="stat-icon blue"><i class="fas fa-star"></i></div>
+        <div class="stat-card-body">
+          <h3>4</h3>
+          <p>Reviews</p>
+        </div>
+      </div>
+      <div class="stat-card">
+        <div class="stat-icon purple"><i class="fas fa-globe"></i></div>
+        <div class="stat-card-body">
+          <h3>5</h3>
+          <p>Countries Visited</p>
+        </div>
+      </div>
+    </div>
+
+    <div class="dashboard-card" id="events">
+      <h3><i class="fas fa-calendar-alt"></i> Upcoming Events</h3>
+      <div class="events-list-sm" id="userEventsList"></div>
+    </div>
+
+    <div class="dashboard-card" id="profile">
+      <h3><i class="fas fa-user-cog"></i> Profile Settings</h3>
+      <form class="auth-form profile-form" id="profileForm">
+        <div class="auth-row">
+          <div class="auth-field">
+            <label for="profileFirstName"><i class="fas fa-user"></i> First Name</label>
+            <input type="text" id="profileFirstName" required>
+          </div>
+          <div class="auth-field">
+            <label for="profileLastName"><i class="fas fa-user"></i> Last Name</label>
+            <input type="text" id="profileLastName" required>
+          </div>
+        </div>
+        <div class="auth-field">
+          <label for="profileEmail"><i class="fas fa-envelope"></i> Email</label>
+          <input type="email" id="profileEmail" disabled style="background:#f5f5f5;cursor:not-allowed;">
+        </div>
+        <button type="submit" class="btn btn-primary">Update Profile</button>
+        <div class="profile-msg" id="profileMsg"></div>
+      </form>
+    </div>
+  </main>
+
+  <script src="js/main.js"></script>
+</body>
+</html>

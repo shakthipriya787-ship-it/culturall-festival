@@ -1,0 +1,193 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Events - Cultural Festivals</title>
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+</head>
+<body>
+  <header class="header">
+    <div class="container">
+      <a href="index.html" class="logo"><img src="images/stackly logo.webp" alt="Stackly Logo" class="logo-img"></a>
+      <nav class="nav">
+        <ul class="nav-list">
+          <li><a href="index.html">Home</a></li>
+          <li><a href="about.html">About</a></li>
+          <li><a href="events.html" class="active">Events</a></li>
+          <li><a href="gallery.html">Gallery</a></li>
+          <li><a href="contact.html">Contact</a></li>
+          <li class="nav-auth-mobile"><a href="login.html">Login</a></li>
+          <li class="nav-auth-mobile"><a href="signup.html">Sign Up</a></li>
+        </ul>
+      </nav>
+      <div class="header-actions">
+        <a href="login.html" class="auth-btn auth-btn-login">Login</a>
+        <a href="signup.html" class="auth-btn auth-btn-signup">Sign Up</a>
+      </div>
+      <div class="hamburger"><i class="fas fa-bars"></i></div>
+    </div>
+  </header>
+
+  <!-- Section 1: Page Hero -->
+  <section class="page-hero">
+    <div class="container">
+      <h1>Festival Events</h1>
+      <p>Explore cultural celebrations happening around the world.</p>
+    </div>
+  </section>
+
+  <!-- Section 2: Event Listings -->
+  <section class="section event-listings">
+    <div class="container">
+      <div class="filter-bar">
+        <button class="filter-btn active" data-filter="all">All</button>
+        <button class="filter-btn" data-filter="music">Music</button>
+        <button class="filter-btn" data-filter="food">Food</button>
+        <button class="filter-btn" data-filter="religious">Religious</button>
+        <button class="filter-btn" data-filter="art">Art</button>
+      </div>
+      <div class="events-grid">
+        <div class="event-card" data-category="religious">
+          <div class="event-img"><img src="images/photo-1533174072545.webp" alt="Event"></div>
+          <div class="event-body">
+            <h3>Diwali Festival of Lights</h3>
+            <p><i class="fas fa-calendar"></i> Oct 28 - Nov 1, 2026</p>
+            <p><i class="fas fa-map-marker-alt"></i> India</p>
+            <p class="event-desc">India's most celebrated festival featuring lamps, fireworks, sweets, and family gatherings.</p>
+            <a href="contact.html" class="btn btn-small">Learn More</a>
+          </div>
+        </div>
+        <div class="event-card" data-category="music">
+          <div class="event-img"><img src="images/photo-1514525253161.webp" alt="Event"></div>
+          <div class="event-body">
+            <h3>Rio Carnival</h3>
+            <p><i class="fas fa-calendar"></i> Feb 21-26, 2026</p>
+            <p><i class="fas fa-map-marker-alt"></i> Brazil</p>
+            <p class="event-desc">World-famous carnival with samba parades, elaborate costumes, and street parties.</p>
+            <a href="contact.html" class="btn btn-small">Learn More</a>
+          </div>
+        </div>
+        <div class="event-card" data-category="food">
+          <div class="event-img"><img src="images/photo-1460723237488.webp" alt="Event"></div>
+          <div class="event-body">
+            <h3>Oktoberfest</h3>
+            <p><i class="fas fa-calendar"></i> Sep 20 - Oct 5, 2026</p>
+            <p><i class="fas fa-map-marker-alt"></i> Germany</p>
+            <p class="event-desc">Munich's legendary beer festival with Bavarian music, food, and traditional attire.</p>
+            <a href="contact.html" class="btn btn-small">Learn More</a>
+          </div>
+        </div>
+        <div class="event-card" data-category="religious">
+          <div class="event-img"><img src="./images/download.webp" alt="Event"></div>
+          <div class="event-body">
+            <h3>Holi Festival</h3>
+            <p><i class="fas fa-calendar"></i> Mar 13-14, 2026</p>
+            <p><i class="fas fa-map-marker-alt"></i> India / Nepal</p>
+            <p class="event-desc">Festival of colors where participants throw vibrant powders in celebration of spring.</p>
+            <a href="contact.html" class="btn btn-small">Learn More</a>
+          </div>
+        </div>
+        <div class="event-card" data-category="art">
+          <div class="event-img"><img src="images/photo-1495020689067.webp" alt="Event"></div>
+          <div class="event-body">
+            <h3>Burning Man</h3>
+            <p><i class="fas fa-calendar"></i> Aug 25 - Sep 2, 2026</p>
+            <p><i class="fas fa-map-marker-alt"></i> USA</p>
+            <p class="event-desc">An annual experiment in temporary community dedicated to art, self-expression, and self-reliance.</p>
+            <a href="contact.html" class="btn btn-small">Learn More</a>
+          </div>
+        </div>
+        <div class="event-card" data-category="music">
+          <div class="event-img"><img src="images/photo-1459749411175.webp" alt="Event"></div>
+          <div class="event-body">
+            <h3>Glastonbury Festival</h3>
+            <p><i class="fas fa-calendar"></i> Jun 24-28, 2026</p>
+            <p><i class="fas fa-map-marker-alt"></i> United Kingdom</p>
+            <p class="event-desc">Iconic performing arts festival featuring top musicians, theater, and circus acts.</p>
+            <a href="contact.html" class="btn btn-small">Learn More</a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Section 3: Calendar -->
+  <section class="section calendar">
+    <div class="container">
+      <div class="section-header">
+        <h2>Festival Calendar 2026</h2>
+        <p>Plan your year with our comprehensive festival calendar.</p>
+      </div>
+      <div class="calendar-grid">
+        <div class="cal-month"><h3>January</h3><ul><li>Jan 1 - New Year Celebrations</li><li>Jan 15 - Pongal (India)</li><li>Jan 25 - Chinese New Year</li></ul></div>
+        <div class="cal-month"><h3>February</h3><ul><li>Feb 2 - Groundhog Day</li><li>Feb 12 - Mardi Gras</li><li>Feb 21 - Rio Carnival</li></ul></div>
+        <div class="cal-month"><h3>March</h3><ul><li>Mar 13 - Holi Festival</li><li>Mar 17 - St. Patrick's Day</li><li>Mar 25 - Nowruz (Persian New Year)</li></ul></div>
+        <div class="cal-month"><h3>April</h3><ul><li>Apr 5 - Songkran (Thailand)</li><li>Apr 12 - Cherry Blossom Fest</li><li>Apr 20 - Coachella</li></ul></div>
+        <div class="cal-month"><h3>May</h3><ul><li>May 1 - Beltane</li><li>May 10 - Cinco de Mayo</li><li>May 25 - Vesak Day</li></ul></div>
+        <div class="cal-month"><h3>June</h3><ul><li>Jun 15 - Dragon Boat Fest</li><li>Jun 21 - Inti Raymi</li><li>Jun 24 - Glastonbury</li></ul></div>
+        <div class="cal-month"><h3>July</h3><ul><li>Jul 4 - Independence Day</li><li>Jul 14 - Bastille Day</li><li>Jul 22 - Obon Festival</li></ul></div>
+        <div class="cal-month"><h3>August</h3><ul><li>Aug 1 - Lammas</li><li>Aug 15 - La Tomatina</li><li>Aug 25 - Burning Man</li></ul></div>
+        <div class="cal-month"><h3>September</h3><ul><li>Sep 15 - Mid-Autumn Fest</li><li>Sep 20 - Oktoberfest</li><li>Sep 30 - Navratri</li></ul></div>
+        <div class="cal-month"><h3>October</h3><ul><li>Oct 15 - Diwali</li><li>Oct 28 - Day of the Dead</li><li>Oct 31 - Halloween</li></ul></div>
+        <div class="cal-month"><h3>November</h3><ul><li>Nov 1 - All Saints' Day</li><li>Nov 15 - Loy Krathong</li><li>Nov 25 - Thanksgiving</li></ul></div>
+        <div class="cal-month"><h3>December</h3><ul><li>Dec 10 - Hanukkah</li><li>Dec 21 - Winter Solstice</li><li>Dec 25 - Christmas</li></ul></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Section 4: CTA -->
+  <section class="section cta-section">
+    <div class="container">
+      <h2>Want to Feature Your Festival?</h2>
+      <p>Partner with us to reach millions of festival enthusiasts worldwide.</p>
+      <a href="contact.html" class="btn btn-primary">Get in Touch</a>
+    </div>
+  </section>
+
+  <footer class="footer">
+    <div class="container footer-grid">
+      <div class="footer-about">
+        <h3><a href="index.html"><img src="images/stackly logo.webp" alt="Stackly Logo" class="footer-logo-img"></a></h3>
+        <p>Celebrating cultural diversity through festivals, traditions, and community events worldwide.</p>
+        <div class="social-links">
+          <a href="404.html"><i class="fab fa-facebook"></i></a>
+          <a href="404.html"><i class="fab fa-instagram"></i></a>
+          <a href="404.html"><i class="fab fa-twitter"></i></a>
+          <a href="404.html"><i class="fab fa-youtube"></i></a>
+        </div>
+      </div>
+      <div class="footer-links">
+        <h4>Quick Links</h4>
+        <ul>
+          <li><a href="about.html">About Us</a></li>
+          <li><a href="events.html">Events</a></li>
+          <li><a href="gallery.html">Gallery</a></li>
+          <li><a href="contact.html">Contact</a></li>
+        </ul>
+      </div>
+      <div class="footer-links">
+        <h4>Categories</h4>
+        <ul>
+          <li><a href="events.html">Music Festivals</a></li>
+          <li><a href="events.html">Food Festivals</a></li>
+          <li><a href="events.html">Religious Festivals</a></li>
+          <li><a href="events.html">Art Festivals</a></li>
+        </ul>
+      </div>
+      <div class="footer-contact">
+        <h4>Contact</h4>
+        <ul>
+          <li><i class="fas fa-map-marker-alt"></i> 123 Culture St, NY 10001</li>
+          <li><i class="fas fa-phone"></i> +1 (555) 123-4567</li>
+          <li><i class="fas fa-envelope"></i> info@culturefest.com</li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom"><p>&copy; 2026 CultureFest. All rights reserved.</p></div>
+  </footer>
+
+  <script src="js/main.js"></script>
+</body>
+</html>
